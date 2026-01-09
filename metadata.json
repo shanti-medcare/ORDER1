@@ -1,0 +1,7 @@
+{
+  "name": "Shanti Medicare",
+  "description": "A modern Pharmacy Management & Ordering PWA with AI-powered medicine list parsing and prescription uploads.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

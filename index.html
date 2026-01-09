@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Shanti Medicare - সাস্থের পাশে, শান্তির সাথে</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --brand-red: #dc2626;
+            --soft-bg: #f8fafc;
+            --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.04), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+        }
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: var(--soft-bg);
+            color: #0f172a;
+            -webkit-tap-highlight-color: transparent;
+            overflow-x: hidden;
+        }
+        .soft-card {
+            background: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        .soft-inset {
+            background: #f1f5f9;
+            border-radius: 1rem;
+            border: 1px solid #e2e8f0;
+        }
+        .btn-primary {
+            background: var(--brand-red);
+            color: white;
+            border-radius: 1rem;
+            font-weight: 700;
+            box-shadow: 0 4px 14px 0 rgba(220, 38, 38, 0.3);
+            transition: transform 0.1s ease;
+        }
+        .btn-primary:active { transform: scale(0.96); }
+        .pattern-overlay {
+            background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-modern { animation: fadeIn 0.4s ease-out forwards; }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="pattern-overlay">
+    <div id="app" class="min-h-screen max-w-md mx-auto relative bg-white shadow-sm ring-1 ring-slate-100 overflow-x-hidden pb-32">
+        <!-- Content will be injected here by index.tsx -->
+    </div>
+    <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3"
+  }
+}
+</script>
+    <script type="module" src="index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
